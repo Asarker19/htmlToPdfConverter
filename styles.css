@@ -1,0 +1,249 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #17213a;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 48px 24px;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(108, 132, 255, 0.12), transparent 50%),
+    #f5f7fb;
+}
+
+.app {
+  width: min(100%, 520px);
+  padding: 44px 48px 36px;
+  border: 1px solid #e8ebf3;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 24px 70px rgba(34, 48, 89, 0.09);
+}
+
+.brand-mark {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #eef0ff;
+  color: #5865d9;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.eyebrow {
+  margin: 32px 0 12px;
+  color: #6a72bc;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+h1 {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: clamp(36px, 8vw, 48px);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 1.12;
+}
+
+.intro {
+  margin: 18px 0 30px;
+  color: #737c91;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+form label {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.input-row {
+  height: 54px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 15px;
+  border: 1px solid #e2e6ef;
+  border-radius: 10px;
+  background: #fff;
+  transition: border-color 150ms, box-shadow 150ms;
+}
+
+.input-row:focus-within {
+  border-color: #747ff0;
+  box-shadow: 0 0 0 3px rgba(116, 127, 240, 0.13);
+}
+
+.input-icon {
+  color: #8d96aa;
+  font-size: 18px;
+}
+
+input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  color: #17213a;
+  background: transparent;
+  font: inherit;
+  font-size: 14px;
+}
+
+input::placeholder {
+  color: #a4abba;
+}
+
+button {
+  width: 100%;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  background: #5865d9;
+  cursor: pointer;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 150ms, transform 150ms;
+}
+
+button:hover:not(:disabled) {
+  background: #4855c7;
+  transform: translateY(-1px);
+}
+
+.secondary-button {
+  margin-top: 10px;
+  border: 1px solid #e2e6ef;
+  color: #333e5d;
+  background: #fff;
+}
+
+.secondary-button:hover:not(:disabled) {
+  border-color: #cbd1e0;
+  color: #26314f;
+  background: #f7f8fc;
+}
+
+.export-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 16px;
+  color: #626d83;
+  cursor: pointer;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.export-option input {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 15px;
+  margin: 2px 0 0;
+  accent-color: #5865d9;
+}
+
+.export-option strong,
+.export-option small {
+  display: block;
+}
+
+.export-option strong {
+  color: #333e5d;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.export-option small {
+  margin-top: 2px;
+  color: #8790a3;
+  font-size: 11px;
+}
+
+button:focus-visible {
+  outline: 3px solid rgba(88, 101, 217, 0.3);
+  outline-offset: 3px;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.75;
+}
+
+.button-arrow {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.status {
+  min-height: 21px;
+  margin: 15px 0 0;
+  color: #8790a3;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.status[data-state="error"] {
+  color: #c33c4b;
+}
+
+.status[data-state="success"] {
+  color: #268260;
+}
+
+.privacy-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 27px;
+  padding-top: 21px;
+  border-top: 1px solid #edf0f5;
+  color: #818a9e;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.privacy-icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  display: grid;
+  place-items: center;
+  margin-top: 1px;
+  border-radius: 50%;
+  color: #278266;
+  background: #e7f6f0;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 34px 26px 28px;
+  }
+}

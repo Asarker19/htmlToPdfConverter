@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self'; script-src 'self';"
+    />
+    <title>HTML to PDF</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <div class="brand-mark" aria-hidden="true">PDF</div>
+      <p class="eyebrow">LOCAL WEB PAGE EXPORTER</p>
+      <h1>Turn a webpage<br />into a PDF.</h1>
+      <p class="intro">
+        Open a live website in the app browser, sign in if needed, then save the
+        page you are viewing as a PDF.
+      </p>
+
+      <form id="convert-form">
+        <label for="url">Website address</label>
+        <div class="input-row">
+          <span class="input-icon" aria-hidden="true">↗</span>
+          <input
+            id="url"
+            name="url"
+            type="url"
+            placeholder="https://example.com"
+            autocomplete="url"
+            required
+          />
+        </div>
+        <button id="convert-button" type="submit">
+          <span id="button-label">Open website</span>
+          <span class="button-arrow" aria-hidden="true">→</span>
+        </button>
+      </form>
+      <button id="save-button" class="secondary-button" type="button" disabled>
+        Save current page as PDF
+      </button>
+      <label class="export-option" for="screen-capture">
+        <input id="screen-capture" type="checkbox" />
+        <span>
+          <strong>Match the screen exactly</strong>
+          <small>Image-based PDF; leave unchecked for sharper, selectable text.</small>
+        </span>
+      </label>
+
+      <p id="status" class="status" role="status" aria-live="polite">
+        First open a page. You can sign in using the separate browser window.
+      </p>
+
+      <div class="privacy-note">
+        <span class="privacy-icon" aria-hidden="true">✓</span>
+        <span>Conversion runs locally. Your page is not uploaded to a service.</span>
+      </div>
+    </main>
+    <script src="renderer.js"></script>
+  </body>
+</html>
